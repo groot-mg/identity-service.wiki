@@ -1,6 +1,4 @@
-# Keycloak 
-
-## How to run
+# How to run
 
 Required `docker` and `docker-compose`.
 
@@ -11,7 +9,7 @@ docker-compose up
 
 To run the entire project, see [docker-local-setup](https://github.com/shopping-api/docker-local-setup)
 
-## Health check
+# Health check
 
 Health check is enabled on Keycloak to ensure the container is running on docker:
 ```shell
