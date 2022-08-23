@@ -27,3 +27,10 @@ Expected response:
   ]
 }
 ```
+
+# Metrics
+
+Metrics in prometheus format are enabled on the endpoint:
+```shell
+http://localhost:8180/metrics
+```
