@@ -10,4 +10,4 @@ See Keycloak Wiki [here](https://github.com/shopping-api/identity-service/wiki/K
 
 ## Identity Service App
 
-See Identity Service App Wiki [here](https://github.com/shopping-api/identity-service/wiki/Identity-Service)
+See Identity Service App Wiki [here](https://github.com/shopping-api/identity-service/wiki/Identity-Service-App)
