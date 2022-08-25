@@ -4,7 +4,7 @@ Required `docker` and `docker-compose`.
 
 For Keycloak instance only, runs docker compose command:
 ```shell
-docker-compose up
+docker-compose up keycloak
 ```
 
 To run the entire project, see [docker-local-setup](https://github.com/shopping-api/docker-local-setup)
