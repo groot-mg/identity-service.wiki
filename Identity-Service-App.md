@@ -9,30 +9,51 @@ docker-compose up
 
 To run the entire project (without the identity-app), see [docker-local-setup](https://github.com/shopping-api/docker-local-setup)
 
+The project runs on `http://localhost:8181`
+
 # Info
 
 Retrieve the app info with the endpoint:
 ```
-http://localhost:8181/identity/private/info
+GET /identity/private/info
 ```
 
 # Health check
 
 Check the app health on the endpoint:
 ```
-http://localhost:8181/identity/private/health
+GET /identity/private/health
 ```
 
 # Metrics
 
 Check the app metrics on the endpoint:
 ```
-http://localhost:8181/identity/private/metrics
+GET /identity/private/metrics
 ```
 
 # Swagger
 
-Swagger is enabled and are locally accessible on:
+Swagger is enabled and are locally accessible on your browser on:
  ```
 http://localhost:8181/identity/swagger-ui/index.html
 ```
+
+---
+# Api Documentation
+
+The Identity app provides endpoint to make login and create new users. 
+
+## login
+
+ ```
+POST /identity/auth
+```
+
+Request body:
+```
+```
+
+
+
+## Register user
