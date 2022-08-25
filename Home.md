@@ -8,6 +8,6 @@ The idea is provide security for the services on [shopping-api](https://github.c
 
 See Keycloak Wiki [here](https://github.com/shopping-api/identity-service/wiki/Keycloak)
 
-## Identity Service
+## Identity Service App
 
-See Identity Service Wiki [here](https://github.com/shopping-api/identity-service/wiki/Identity-Service)
+See Identity Service App Wiki [here](https://github.com/shopping-api/identity-service/wiki/Identity-Service)
