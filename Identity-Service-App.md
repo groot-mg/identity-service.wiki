@@ -46,14 +46,51 @@ The Identity app provides endpoint to make login and create new users.
 
 ## login
 
- ```
-POST /identity/auth
+The below endpoint is provided for login:
+```
+POST /identity/v1/auth
 ```
 
 Request body:
-```
+```json
+{
+     "username": "",
+     "password": ""
+}
 ```
 
+If successfully logged in, the response looks like:
+```json
+{
+	"tokenType": "Bearer",
+	"token": "token"
+}
+```
 
+Errors might return `400`, `401` or `500` response status code
 
 ## Register user
+
+The below endpoint is provided to register a new user:
+```
+POST /identity/v1/users
+```
+Request body:
+```json
+{
+	"username": "",
+	"password": "",
+	"repeatPassword": "",
+	"lastName": "",
+	"firstName": "",
+	"email": "",
+	"userType": ""
+}
+```
+
+Client type should be `CLIENT` or `SALES`.
+
+A successfully registration will return `204` response status code.
+
+Errors might return `400` or `500` response status code
+
