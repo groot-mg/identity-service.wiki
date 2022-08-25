@@ -34,3 +34,10 @@ Metrics in prometheus format are enabled on the endpoint:
 ```shell
 http://localhost:8180/metrics
 ```
+
+# Swagger
+
+Swagger is available on the endpoint:
+```
+http://localhost:8181/identity/swagger-ui/index.html
+```
