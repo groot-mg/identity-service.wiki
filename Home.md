@@ -10,4 +10,6 @@ See Keycloak Wiki [here](https://github.com/shopping-api/identity-service/wiki/K
 
 ## Identity Service App
 
+Identity App was built to help login and create new users locally.
+
 See Identity Service App Wiki [here](https://github.com/shopping-api/identity-service/wiki/Identity-Service-App)
