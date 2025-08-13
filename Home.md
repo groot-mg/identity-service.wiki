@@ -2,7 +2,7 @@ Welcome to the identity-service wiki!
 
 This repo uses the Keycloak as Identity with OpenID Connect.
 
-The idea is provide security for the services on [shopping-api](https://github.com/shopping-api).
+The idea is provide security for the services on [groot-mg](https://github.com/groot-mg).
 
 ## Keycloak
 
