@@ -13,7 +13,7 @@ To run the entire project, see [docker-local-setup](https://github.com/shopping-
 
 Health check is enabled on Keycloak to ensure the container is running on docker:
 ```shell
-http://localhost:8180/health
+http://localhost:9000/health
 ```
 Expected response:
 ```json
@@ -32,5 +32,5 @@ Expected response:
 
 Metrics in prometheus format are enabled on the endpoint:
 ```shell
-http://localhost:8180/metrics
+http://localhost:9000/metrics
 ```
