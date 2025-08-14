@@ -88,7 +88,7 @@ Request body:
 }
 ```
 
-Client type should be `CLIENT` or `SALES`.
+Client type should be `CLIENT` or `SUPPORT`.
 
 A successfully registration will return `204` response status code.
 
